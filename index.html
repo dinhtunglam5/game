@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Lật Thẻ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1> Game Lật Thẻ</h1>
+
+  <div id="menu">
+    <button onclick="startGame(6)">Dễ</button>
+    <button onclick="startGame(8)">Trung bình</button>
+    <button onclick="startGame(10)">Khó</button>
+  </div>
+
+  <p>Điểm: <span id="score">0</span> | Thời gian: <span id="time">60</span>s</p>
+  <div id="game-board"></div>
+
+  <!-- 🔊 Âm thanh khi lật thẻ -->
+<audio id="flip-sound" preload="auto">
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_164b4e6a47.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🔊 Âm thanh khi thắng -->
+<audio id="win-sound" preload="auto">
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_7fbb08b0d3.mp3" type="audio/mpeg">
+</audio>
+<!-- 🔊 Âm thanh khi thua -->
+<audio id="lose-sound" preload="auto">
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_5f1f3c8b6e.mp3" type="audio/mpeg">
+</audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
